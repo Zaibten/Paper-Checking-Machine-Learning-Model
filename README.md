@@ -55,11 +55,3 @@ The dataset contains:
 6. Generate score and feedback  
 
 ---
-
-## ▶️ How to Run
-
-### 1. Clone the repository
-```bash
-git clone https://github.com/Zaibten/paper-checking-ml-model.git
-
----
