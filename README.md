@@ -72,4 +72,10 @@ The dataset contains:
 <img width="913" height="874" alt="svm_results" src="https://github.com/user-attachments/assets/6194e798-0761-455c-9b3c-aeabe358554b" />
 <img width="2334" height="2058" alt="algo7to10_cm" src="https://github.com/user-attachments/assets/609d5131-0552-4ef4-95df-bcf09df8b78b" />
 <img width="1062" height="1024" alt="voting_cm" src="https://github.com/user-attachments/assets/71f4f32a-096a-4869-ad25-726723ceeb55" />
+<img width="3269" height="2727" alt="model_comparison_full" src="https://github.com/user-attachments/assets/222923aa-2af6-4440-b76b-fc97bd8da1f9" />
+<img width="1777" height="724" alt="hyperparameter_tuning" src="https://github.com/user-attachments/assets/2a611463-dd99-464a-938c-bc2f9b514311" />
+<img width="2978" height="2058" alt="learning_curves" src="https://github.com/user-attachments/assets/549ea62f-008d-4086-9843-0ce8b31351a2" />
+<img width="1478" height="724" alt="feature_count_accuracy" src="https://github.com/user-attachments/assets/40c0b064-3a8c-450a-85ed-9889e9b1d422" />
+<img width="2978" height="884" alt="per_class_metrics" src="https://github.com/user-attachments/assets/1a6b6288-5c70-403f-874b-c057d9cf13ed" />
+<img width="3128" height="882" alt="pca_analysis" src="https://github.com/user-attachments/assets/c5638dce-763a-410e-bee8-dc25b08e645e" />
 
